@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+
+<head lang="en">
+    <!--
+      Practical 7A
+      Filename:   pc_customer.html
+
+   -->
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pets Care Booking Form</title>
+    <link rel="stylesheet" href="pc_base.css">
+    <link rel="stylesheet" href="pc_styles2.css">
+    <link rel="stylesheet" href="pc_forms2.css">
+    <link rel="stylesheet" href="pc_validate.css">
+    <script src="pc_formsubmit2.js"></script>
+</head>
+
+<body>
+    <header>
+        <img src="pc_logo.png" alt="Pet Care" id="logoimg" />
+        <nav>
+            <a id="navicon" href="#"><img src="pc_navicon.png" alt="" /></a>
+            <ul>
+                <li><a href="#">home</a></li>
+                <li><a href="#">service</a></li>
+                <li><a href="#">location</a></li>
+                <li><a href="#">promotions</a></li>
+                <li><a href="#">account</a></li>
+                <li><a href="#">reviews</a></li>
+                <li><a href="#">about us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section>
+        <h1>Booking Form</h1>
+        <p>Thank you for using our online booking form for quick and easy booking. Please enter your name and phone number and whether you want to come personally to shop or you require our staff to fetch and bring back your pet. Note that required values
+            are marked by an asterisk (*). If you want to book our service over the phone, call us at
+            <a href="tel:+6567721900">(65) 67721900</a>.</p>
+        <form action="http://www.example.com/petcare/booking" method="post">
+            <div>
+                <label for="nameBox">Name*</label>
+                <input type="text" id="nameBox" name="custName">
+            </div>
+            <div>
+                <label for="phoneBox">Phone*</label>
+                <input type="text" id="phoneBox" name="custPhone">
+            </div>
+            <div>
+                <label for="visitBox">Date</label>
+                <input type="date" id="visitBox" name="visitDate">
+            </div>
+            <div>
+                <input type="radio" name="bookingType" id="fetching" checked="checked">
+                <label for="fetching">Fetching</label>
+                <input type="radio" name="bookingType" id="visit">
+                <label for="visit">Visit</label>
+            </div>
+            <fieldset id="fetchingInfo">
+                <legend>Fetching Options</legend>
+                <textarea name="fetAddress" id="addressBox" cols="30" rows="10"></textarea>
+                <label for="fetBox">Fetching Time (leave blank for earliest fetching)</label>
+                <input type="time" name="fetTime" id="fetBox">
+            </fieldset>
+            <fieldset disabled="disabled" id="pickupInfo">
+                <legend>Pickup Options</legend>
+                <label for="pickupBox">Pickup Time (leave blank for earliest
+pickup)</label>
+                <input type="time" name="pickupTime" id="pickupBox">
+            </fieldset>
+            <div>
+                <input type="submit" value="Begin Ordering Your
+Service">
+            </div>
+        </form>
+
+    </section>
+
+    <footer>
+        <h1>Service</h1>
+        <a href="#">Pet Lodging</a>
+        <a href="#">Long Term Pet Lodging</a>
+        <a href="#">Fur Grooming</a>
+        <a href="#">Nail Grooming</a>
+        <a href="#">Special Anti-Flea Bath</a>
+        <a href="#">Massage</a>
+        <a href="#">Dental Care</a>
+        <h1>ABOUT US</h1>
+        <a href="#">Our Story</a> <a href="#">Blog</a> <a href="#">Forum</a> <a href="#">Pets Bento</a>
+        <h1>CUSTOMER SERVICE</h1>
+        <a href="#">Special Arrangement</a>
+        <a href="#">Contact Us</a>
+        <a href="#">FAQs</a>
+        <h1>MY ACCOUNT</h1>
+        <a href="#">Create an Account</a> <a href="#">Sign In</a> <a href="#">Pet Status</a>
+        <h1>NUTRITION</h1>
+        <a href="#">Nutrition Information</a> <a href="#">Food Allergen</a> <a href="#">Pets Diet</a>
+        <h1>POLICIES</h1>
+        <a href="#">Privacy Policy</a> <a href="#">Terms of Use</a>
+        <address>
+            Pets Care <br />
+            Singapore Polytechnic<br />
+            500 Dover Road<br />
+            (65) 6772 - 1900
+        </address>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!--
+      
+      Practocal 7A
+      Filename:   pc_build.html
+
+   -->
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pets Care Service Ordering Form</title>
+    <link rel="stylesheet" href="pc_base.css">
+    <link rel="stylesheet" href="pc_styles2.css">
+    <link rel="stylesheet" href="pc_forms2.css">
+    <link rel="stylesheet" href="pc_validate.css">
+    <script src="pc_formsubmit2.js"></script>
+</head>
+
+<body>
+    <header>
+        <img src="pc_logo.png" alt="Pet Care" id="logoimg" />
+        <nav>
+            <a id="navicon" href="#"><img src="pc_navicon.png" alt="" /></a>
+            <ul>
+                <li><a href="#">home</a></li>
+                <li><a href="#">service</a></li>
+                <li><a href="#">location</a></li>
+                <li><a href="#">promotions</a></li>
+                <li><a href="#">account</a></li>
+                <li><a href="#">reviews</a></li>
+                <li><a href="#">about us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section>
+        <h1>Service Order</h1>
+        <p>Everyone wants the best for their pets. Let your precious pet indulge in our wide range of service. Choose from the service below. Please note that the service duration will increase with the number of services that you have ordered. If you have
+            more than one pets, please use a separate booking form for each of them.
+        </p>
+        <form action="http://www.example.com/petcare/order" method="post">
+            <div>
+                <label for="typeBox">Animal Type</label>
+                <select name="petType" id="typeBox">
+<option value="Dog">Dog</option>
+<option value="Cat">Cat</option>
+<option value="Rabbit">Rabt</option>
+<option value="Others">Others</option>
+</select>
+            </div>
+            <div>
+                <label for="ageBox">Age of Pet</label>
+                <input type="number" name="petsAge" id="ageBox" value="1" min="1" max="20">
+            </div>
+            <div>
+                <img src="pc_sizes.png" alt="size">
+                <label for="sizeBox">Pet Size</label>
+                <input type="range" name="petSize" id="sizeBox" value="14" step="2" min="10" max="16">
+            </div>
+            <div>
+                <input type="checkbox" name="lodging" id="lodgingBox">
+                <label for="lodgingBox">Lodging</label>
+                <input type="checkbox" name="grooming" id="groomingBox">
+                <label for="groomingBox">Grooming</label>
+            </div>
+            <fieldset>
+                <legend>Lodging Service</legend>
+                <div>
+                    <label for="daysBox">No of Days</label>
+                    <input type="number" name="days" id="daysBox" value="1" min="1" max="30">
+                </div>
+            </fieldset>
+            <div>
+                <label for="meal">Meal</label>
+                <label for="deluxeMeal">
+<input type="radio" name="meal" id="deluxeMeal"
+
+value="deluxe"
+
+checked="checked">
+Deluxe
+</label>
+                <label for="premiumMeal">
+<input type="radio" name="meal" id="premiumMeal"
+value="premium">
+Premium
+</label>
+            </div>
+            <div>
+                <label for="room">Room</label>
+                <label for="deluxeRoom">
+<input type="radio" name="room" id="deluxeRoom"
+
+value="deluxe"
+
+checked="checked">
+Deluxe
+</label>
+                <label for="premiumRoom">
+<input type="radio" name="room" id="premiumRoom"value="premium">
+Premium
+</label>
+            </div>
+            <div>
+                <label for="walk">Daily Walk</label>
+                <label for="noneWalk">
+<input type="radio" name="walk" id="noneWalk"
+
+value="none">
+None
+</label>
+                <label for="min30">
+<input type="radio" name="walk" id="min30" value="min30"
+checked="checked">
+30min
+</label>
+            </div>
+            <div>
+                <label for="medication">Medication</label>
+                <label for="yesMedication">
+<input type="radio" name="medication" id="yesMedication"
+value="yes">
+Yes
+</label>
+                <label for="noMedication">
+<input type="radio" name="medication" id="noMedication"
+value="no" checked="checked">
+No
+</label>
+            </div>
+            <div>
+                <label for="allergies">Allergies</label>
+                <label for="yesAllergies">
+<input type="radio" name="allergies" id="yesAllergies" value="yes">
+Yes
+</label>
+                <label for="noAllergies">
+<input type="radio" name="allergies" id="noAllergies"
+
+value="no"
+
+checked="checked">
+No
+</label>
+            </div>
+            <fieldset>
+                <legend>Grooming Service</legend>
+                <div>
+                    <label for="hair">Hair Grooming</label>
+                    <label for="yesHair">
+<input type="radio" name="hair" id="yesHair" value="yes">
+Yes
+</label>
+                    <label for="noHair">
+<input type="radio" name="hair" id="noHair"
+
+value="no"checked>
+No
+</label>
+                </div>
+                <div>
+                    <label for="nail">Nail Grooming</label>
+                    <label for="yesNail">
+<input type="radio" name="nail" id="yesNail" value="yes">
+Yes
+</label>
+                    <label for="noNail">
+<input type="radio" name="nail" id="noNail" value="no"
+
+checked>
+No
+</label>
+                </div>
+                <div>
+                    <label for="bath">Anti-Flea Bath</label>
+                    <label for="yesBath">
+<input type="radio" name="bath" id="yesBath" value="yes">
+Yes
+</label>
+                    <label for="noBath">
+<input type="radio" name="bath" id="noBath" value="no"
+
+checked>
+No
+</label>
+                </div>
+                <div>
+                    <label for="massage">Massage</label>
+                    <label for="yesMassage">
+<input type="radio" name="massage" id="yesMassage"
+
+value="yes">
+Yes
+</label>
+                    <label for="noMassage">
+<input type="radio" name="massage" id="noMassage"
+
+value="no"
+
+checked>
+No</label>
+                </div>
+                <div>
+                    <label for="dental">Dental Care</label>
+                    <label for="yesDental">
+<input type="radio" name="dental" id="yesDental"
+
+value="yes">
+Yes
+</label>
+                    <label for="noDental">
+<input type="radio" name="dental" id="noDental" value="no"
+checked>
+No
+</label>
+                </div>
+            </fieldset>
+            <div>
+                <input type="submit" value="Add to your Order">
+            </div>
+        </form>
+    </section>
+
+    <footer>
+        <h1>Service</h1>
+        <a href="#">Pet Lodging</a>
+        <a href="#">Long Term Pet Lodging</a>
+        <a href="#">Fur Grooming</a>
+        <a href="#">Nail Grooming</a>
+        <a href="#">Special Anti-Flea Bath</a>
+        <a href="#">Massage</a>
+        <a href="#">Dental Care</a>
+        <h1>ABOUT US</h1>
+        <a href="#">Our Story</a> <a href="#">Blog</a> <a href="#">Forum</a> <a href="#">Pets Bento</a>
+        <h1>CUSTOMER SERVICE</h1>
+        <a href="#">Special Arrangement</a>
+        <a href="#">Contact Us</a>
+        <a href="#">FAQs</a>
+        <h1>MY ACCOUNT</h1>
+        <a href="#">Create an Account</a> <a href="#">Sign In</a> <a href="#">Pet Status</a>
+        <h1>NUTRITION</h1>
+        <a href="#">Nutrition Information</a> <a href="#">Food Allergen</a> <a href="#">Pets Diet</a>
+        <h1>POLICIES</h1>
+        <a href="#">Privacy Policy</a> <a href="#">Terms of Use</a>
+        <address>
+                  Pets Care <br />
+                  Singapore Polytechnic<br />
+                  500 Dover Road<br />
+                  (65) 6772 - 1900
+            </address>
+    </footer>
+</body>
+
+</html>

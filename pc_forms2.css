@@ -1,0 +1,61 @@
+/*
+   Practical 7A
+   Filename: pc_forms2.css
+
+*/
+
+/* Form Layout Styles */
+
+form {
+   display: -webkit-flex;
+   display: flex;
+   -webkit-flex-flow: row wrap;
+   flex-flow: row wrap;
+} 
+
+fieldset {
+    background-color: rgb(214, 214, 214);
+   -webkit-flex: 1 1 300px;
+   flex: 1 1 300px; 
+   margin: 10px;  
+}
+
+div {
+   margin: 5px;
+   width: 100%;
+}
+
+legend {
+   color: white;
+   background-color: rgb(241, 92, 255);;
+}
+
+label {
+   display: inline-block;
+   width: 120px;
+}
+
+img[src="pc_sizes.png"] {
+   display: block;
+   margin-left: 135px;
+}
+
+fieldset#pickupInfo label, fieldset#fetchingInfo label {
+   margin-bottom: 10px;
+   width: 100%;
+}
+
+textarea {
+   display: block;
+   width: 90%;
+   height: 100px;
+}
+
+input[type="submit"] {
+   height: 50px;
+   width: 200px;
+}
+
+input#sizeBox {
+   width: 240px;
+}
